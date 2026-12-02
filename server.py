@@ -11,8 +11,8 @@ surrogate (preferred on this VM) or the ANTHROPIC_API_KEY env var
 The assistant's instructions live in system-prompt.md — the Allocation
 Assistant rules in the same discipline as the Donor Management
 Assistant's 20 rules. The knowledge base is allocation-guide.md — a
-plain-language distillation of the OPTN allocation policies
-(Policies 5, 6, 8, 9, 10, 21), OPTN Policies Nov 18, 2026, with every
+plain-language distillation of all allocation-relevant OPTN policies
+(Policies 1–18 and 21), OPTN Policies Nov 18, 2026, with every
 rule traced to its policy section. Neither file's content is edited here.
 
 Training and decision support only. This assistant NEVER makes an
@@ -57,8 +57,8 @@ with open(CASES_PATH, encoding="utf-8") as f:
 SYSTEM_PROMPT = (
     "You are the Allocation AI Assistant for Novem Vitae Consulting. "
     "Your knowledge is the OPTN Allocation Guide — a plain-language "
-    "distillation of the OPTN allocation policies (Policies 5, 6, 8, 9, "
-    "10, and 21), OPTN Policies, November 18, 2026 — included below in "
+    "distillation of all allocation-relevant OPTN policies (Policies 1–18 "
+    "and 21), OPTN Policies, November 18, 2026 — included below in "
     "full. Every rule in the guide carries its OPTN policy section. When "
     "you cite a rule, cite the policy section (for example, 'Policy 8.3.A' "
     "or 'Policy 9.8, Table 9-5'). The guide is your only knowledge source "
