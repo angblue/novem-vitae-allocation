@@ -1,1 +1,42 @@
-[{"input":"Deceased donor kidney, blood type O, KDPI 35%. Two blood type O candidates are on the match run. Candidate A: CPRA 98%, 6 years of waiting time, EPTS 25%. Candidate B: CPRA 0%, 2 years of waiting time, EPTS 60%. Both are active and listed at programs within 250 nautical miles of the donor hospital. Who is ranked first, and why?","n":1,"title":"Kidney offer, two candidates (CPRA vs waiting time)"},{"input":"Adult liver candidate, 52 years old, fulminant hepatic failure with a life expectancy without transplant of less than 7 days. The transplant hospital submitted the Liver Status 1A Justification Form and the candidate is registered as status 1A. Calculated MELD is 40. A donor liver becomes available 300 nautical miles from the candidate's hospital. Where does this candidate sit in the liver match run, and what must the program keep current to hold the status?","n":2,"title":"Status 1A liver (fulminant failure)"},{"input":"Donor heart, blood type A, available 100 nautical miles away. Two blood type A adult candidates are on the match run. Candidate A is admitted to the registering hospital on VA ECMO for cardiogenic shock, day 3 of support, with a Status 1 Justification Form submitted. Candidate B is at home on a dischargeable LVAD with no complications. What status is each candidate, and who is offered the heart first?","n":3,"title":"Heart status: VA ECMO vs LVAD"},{"input":"Deceased donor lungs, blood type O. Two blood type O adult candidates are on the match run. Candidate A has a Lung Composite Allocation Score (CAS) of 72 and is listed 400 nautical miles from the donor hospital. Candidate B has a CAS of 45 and is listed 80 nautical miles from the donor hospital. Who ranks first, and what goes into the CAS that puts them there?","n":4,"title":"Lung CAS comparison"}]
+[
+  {
+    "input": "Deceased donor kidney, blood type O, KDPI 35%. Two blood type O candidates are on the match run. Candidate A: CPRA 98%, 6 years of waiting time, EPTS 25%. Candidate B: CPRA 0%, 2 years of waiting time, EPTS 60%. Both are active and listed at programs within 250 nautical miles of the donor hospital. Who is ranked first, and why?",
+    "n": 1,
+    "title": "Kidney offer, two candidates (CPRA vs waiting time)"
+  },
+  {
+    "input": "Adult liver candidate, 52 years old, fulminant hepatic failure with a life expectancy without transplant of less than 7 days. The transplant hospital submitted the Liver Status 1A Justification Form and the candidate is registered as status 1A. Calculated MELD is 40. A donor liver becomes available 300 nautical miles from the candidate's hospital. Where does this candidate sit in the liver match run, and what must the program keep current to hold the status?",
+    "n": 2,
+    "title": "Status 1A liver (fulminant failure)"
+  },
+  {
+    "input": "Donor heart, blood type A, available 100 nautical miles away. Two blood type A adult candidates are on the match run. Candidate A is admitted to the registering hospital on VA ECMO for cardiogenic shock, day 3 of support, with a Status 1 Justification Form submitted. Candidate B is at home on a dischargeable LVAD with no complications. What status is each candidate, and who is offered the heart first?",
+    "n": 3,
+    "title": "Heart status: VA ECMO vs LVAD"
+  },
+  {
+    "input": "Deceased donor lungs, blood type O. Two blood type O adult candidates are on the match run. Candidate A has a Lung Composite Allocation Score (CAS) of 72 and is listed 400 nautical miles from the donor hospital. Candidate B has a CAS of 45 and is listed 80 nautical miles from the donor hospital. Who ranks first, and what goes into the CAS that puts them there?",
+    "n": 4,
+    "title": "Lung CAS comparison"
+  },
+  {
+    "input": "Deceased donor kidney and pancreas are available from the same donor, who is 45 years old with a BMI of 28. A kidney-pancreas candidate and a kidney-alone candidate are both on the match run. Who is offered the kidney first, and what happens after the kidney and pancreas have been offered together through classifications 1\u20134?",
+    "n": 5,
+    "title": "Kidney-pancreas vs kidney-alone (KP priority)"
+  },
+  {
+    "input": "A candidate is listed for an intestine transplant and also needs a liver \u2014 a multivisceral candidate. How does OPTN policy allocate the intestine and the liver, and what is not specified in the policy for multivisceral candidates?",
+    "n": 6,
+    "title": "Intestine and multivisceral allocation"
+  },
+  {
+    "input": "A deceased donor kidney match run has been executed, and then the donor tests positive for HIV. What must the host OPO do, and which candidates can still receive organs from this donor?",
+    "n": 7,
+    "title": "Required tests: donor HIV positive after the match run"
+  },
+  {
+    "input": "One donor liver is available. A liver-kidney candidate with MELD 32 at a hospital 200 nautical miles away and a heart-liver candidate both want it. Who gets priority, and does OPTN policy rank the two combinations against each other?",
+    "n": 8,
+    "title": "Competing multi-organ combinations for one liver"
+  }
+]
