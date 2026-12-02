@@ -6,7 +6,7 @@
 
 - **How match runs and organ offers work** — Policy 5 (plus Policy 1.4, allocation during emergencies).
 - **Kidney allocation** — Policy 8: KDPI, EPTS, CPRA, waiting time, pediatric and prior-donor priority.
-- **Liver allocation** — Policy 9: Status 1A/1B, MELD and PELD, exceptions, acuity circles, liver-kidney, expedited placement.
+- **Liver allocation** — Policy 9: Status 1A/1B, MELD and PELD, exceptions, distance bands (150/250/500 nautical miles), liver-kidney, expedited placement.
 - **Heart allocation** — Policy 6: adult and pediatric status tiers, blood type, distance.
 - **Lung allocation** — Policy 10 and Policy 21: the Lung Composite Allocation Score (CAS), blood type, pediatric lung allocation.
 
