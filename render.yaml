@@ -1,0 +1,22 @@
+# Render Blueprint — one-click deploy of the Novem Vitae Allocation AI Assistant.
+# In Render: New > Blueprint, point it at this repo, and it creates the
+# web service below. Then set ANTHROPIC_API_KEY in the dashboard (see README).
+# The persistent disk keeps allocation.db (accounts + seat codes) across
+# restarts and redeploys; the start command symlinks it into place.
+# No custom domain is declared yet — Angela decides the subdomain
+# (e.g. alloc.novemvitae.org) and the DNS CNAME after the first deploy.
+services:
+  - type: web
+    name: novem-vitae-allocation
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: ln -sf /var/data/allocation.db allocation.db && uvicorn server:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: ADMIN_KEY
+        generateValue: true
+    disk:
+      name: allocation-data
+      mountPath: /var/data
+      sizeGB: 1
